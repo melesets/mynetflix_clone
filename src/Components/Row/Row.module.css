@@ -1,0 +1,65 @@
+.rowTitle {
+  color: #e5e5e5;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  padding-left: 50px;
+}
+
+/* Make wrapper stable */
+.row {
+  margin-bottom: 2.25rem;
+  color: #fff;
+  position: relative;
+  z-index: 1;
+  transition: z-index 0.3s ease;
+}
+
+.row:hover {
+  z-index: 99;
+}
+
+/* Swiper container */
+.row :global(.swiper) {
+  padding: 0 50px 20px 50px; /* added bottom padding to prevent shadow clipping */
+  overflow: visible !important;
+}
+
+/* Slides */
+.row :global(.swiper-slide) {
+  display: flex;
+  align-items: center;
+  height: 100%; /* remove 130% */
+  overflow: visible !important;
+  z-index: 1;
+  transition: z-index 0.3s ease;
+}
+
+.row :global(.swiper-slide:hover) {
+  z-index: 99;
+}
+
+/* Navigation buttons base style */
+.row :global(.swiper-button-prev),
+.row :global(.swiper-button-next) {
+  background: transparent !important;
+  color: white !important;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Smaller arrow icon */
+.row :global(.swiper-button-prev::after),
+.row :global(.swiper-button-next::after) {
+  font-size: 14px !important;
+}
+
+/* Show on hover */
+.row:hover :global(.swiper-button-prev),
+.row:hover :global(.swiper-button-next) {
+  opacity: 1;
+  pointer-events: auto;
+}

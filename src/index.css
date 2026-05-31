@@ -1,0 +1,28 @@
+
+/* Import a clean, modern font from Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: #141414;  /* Netflix's dark background color */
+  color: white;
+  overflow-x: hidden;         /* Prevent horizontal scrollbar on body */
+  overflow-y: auto;           /* Enable vertical scrolling */
+}
+
+
+img {
+  user-select: none;
+  -webkit-user-drag: none;
+}
+
+/* Smooth scrolling for the entire page */
+html {
+  scroll-behavior: smooth;
+}
